@@ -7,7 +7,8 @@
 
 
 - 👋 Hi, I’m Divyangi.
-- ✨ I am a Software Engineer at Microsoft working with Azure.
+- 🗽 I am currently a Masters student at NYU Courant pursuing my MS in Computer Science.
+- ✨ I am a Ex-Software Engineer at Microsoft Azure and Cisco.
 - 👀 I was a Google Summer of Code 2023 contributor at Catrobat.
 - 🐬 I have interned as an SDE Intern at Cisco, Datainsights, Microsoft and Tenfins.
 - 🌱 I’m currently learning a ton of new things.
